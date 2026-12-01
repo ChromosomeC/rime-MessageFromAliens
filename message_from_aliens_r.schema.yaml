@@ -1,0 +1,127 @@
+# Rime schema settings
+# encoding: utf-8
+
+schema:
+  schema_id: message_from_aliens_r
+  name: 外星來信
+  version: "1.0"
+  author: x²-y²
+  description: 通過部件輸入《外星來信》中字符之方法
+
+engine:
+  processors:
+    - ascii_composer
+    - key_binder
+    - speller
+    - punctuator
+    - selector
+    - navigator
+    - express_editor
+  segmentors:
+    - abc_segmentor
+    - punct_segmentor
+    - fallback_segmentor
+  translators:
+    - echo_translator
+    - punct_translator
+    - table_translator
+
+translator:
+  dictionary: message_from_aliens_r
+  enable_charset_filter: false
+  enable_completion: true
+  # preedit_format:
+    # - "xlit|abcdefghijklmnopqrstuvwxyz|abc󶀁ef󷀛hi󷆗󷀓󷆜m󷈶op󷂸rs󷀚uvw󶁶yz|"
+  comment_format:
+    - "xform/^.*/~/"
+
+
+key_binder:
+  bindings:
+
+    - when:   paging
+      accept: comma
+      send:   Page_Up
+
+    - when:   has_menu
+      accept: period
+      send:   Page_Down
+
+punctuator:
+  half_shape:
+    ',': { commit: 　 }
+    # "'": {pair: ["「", "」"]}
+  full_shape:
+    ',': { commit: 　 }
+    # "'": {pair: ["「", "」"]}
+
+# editor:
+  # bindings:
+    # bar: commit_comment
+
+speller:
+  alphabet: zyxwvutsrqponlkjihgfedcba[];
+  delimiter: " '"
+  algebra:
+    - derive/󷣹/j/
+    - derive/󷀩/k/
+    - derive/󷣸/n/
+    - derive/󷖠/l/
+    - derive/󷠠/l/
+    - derive/󷄀/h/
+    - derive/󷃐/w/
+    - derive/󷃑/s/
+    - derive/󷅀/t/
+    - derive/󷅁/f/
+    - derive/󷅠/g/
+    - derive/󷝠/t/
+    - derive/󷆀/u/
+    - derive/󷆁/i/
+    - derive/󷆠/q/
+    - derive/󷆡/a/
+    - derive/󷇠/s/
+    - derive/󷇡/z/
+    - derive/󷈀/o/
+    - derive/󷉠/p/
+    - derive/󷌀/v/
+    - derive/󷎀/b/
+    - derive/󷎰/t/
+    - derive/󷐠/r/
+    - derive/󷑠/g/
+    - derive/󷑡/f/
+    - derive/󷑰/y/
+    - derive/󷒀/y/
+    - derive/󷖐/y/
+    - derive/󷒠/e/
+    - derive/󷓰/e/
+    - derive/󷗠/q/
+    - derive/󷣑/d/
+    - derive/󷣒/x/
+    - derive/󷘰/x/
+    - derive/󷘱/c/
+    - derive/󷙁/o/
+    - derive/󷙀/l/
+    - derive/󷚀/w/
+    - derive/󷚠/u/
+    - derive/󷜰/y/
+    - derive/󷡰/s/
+    - derive/󷝀/s/
+    - derive/󷞀/b/
+    - derive/󷞁/v/
+    - derive/󷢰/x/
+    - derive/󷟐/e/
+    - derive/󷟰/y/
+    - derive/󷊀/;/
+    - derive/󷊚/[/
+    - derive/󷊙/]/
+    - derive/󷣷/l/
+
+menu:
+  alternative_select_labels: [ 󷀩, 󷀪, 󷀫, 󷀬, 󷀭, 󷀮, 󷀱, 󷂙, 󷂚, 󷂛]
+  page_size: 10
+
+style:
+  font_point: 18
+  font_face: Message From Aliens:bold, Microsoft YaHei
+  comment_font_face: Message From Aliens, Microsoft YaHei
+  label_font_face: Message From Aliens:black, Microsoft YaHei
