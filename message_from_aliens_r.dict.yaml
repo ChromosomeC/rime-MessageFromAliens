@@ -3,7 +3,7 @@
 
 ---
 name: message_from_aliens_r
-version: "1.46"
+version: "1.6"
 sort: original
 use_preset_vocabulary: false
 ...
@@ -368,6 +368,10 @@ use_preset_vocabulary: false
 󷅗	󷅁󷚠󷌀
 󷅘	󷖠󷅀󷖠󷄀
 󷅙	󷖠󷅁󷖠󷄀
+󷅚	󷅀󷑰󷎰
+󷅛	󷅁󷑰󷎰
+󷅜	󷅀󷟰󷟐
+󷅝	󷅁󷟰󷟐
 
 󷅡	󷈀󷅠
 󷅢	󷖠󷣹󷣹󷀩󷅠
@@ -455,7 +459,7 @@ use_preset_vocabulary: false
 󷇨	󷅀󷇠
 󷇩	󷅁󷇡
 󷇪	󷅀󷇡
-󷇫	󷅁󷇡
+󷇫	󷅁󷇠
 󷇬	󷣹󷇠󷣹󷖠󷣹󷒠󷖠󷣹󷒠
 󷇭	󷣹󷇡󷣹󷖠󷣹󷒠󷖠󷣹󷒠
 
@@ -786,7 +790,7 @@ use_preset_vocabulary: false
 󷏎	󷄀󷎰
 󷏏	󷣹󷄀󷎰
 󷏐	󷖠󷄀󷎰
-󷏑	󷃑󷃐󷎰
+󷏑	󷣹󷣹󷎰
 󷏒	󷑠󷎰
 󷏓	󷈀󷅠󷎰
 󷏔	󷈀󷅀󷌀󷎰
@@ -949,7 +953,7 @@ use_preset_vocabulary: false
 󷒺	󷒠󷆠
 󷒻	󷒠󷆡
 󷒼	󷒠󷆠󷆡
-󷒽	󷒠󷆠󷊙
+󷒽	󷣹󷒠󷊙
 󷒾	󷒠󷆠󷙀
 󷒿	󷒠󷆠󷙁
 󷓀	󷒠󷆠󷐠
@@ -999,6 +1003,7 @@ use_preset_vocabulary: false
 󷔅	󷠠󷎰󷅀󷚀󷀩
 󷔆	󷅀󷠠󷎰
 󷔇	󷅁󷠠󷎰
+󷔈	󷓰󷒀󷎰
 
 󷔐	󷣹󷒠󷣹
 󷔑	󷣹󷒠󷣹󷚀
@@ -1016,8 +1021,8 @@ use_preset_vocabulary: false
 󷔢	󷣹󷒠󷣹󷒠󷣹󷒠
 󷔣	󷣹󷒠󷣹󷒠󷣹󷒠󷣹󷒠
 󷔤	󷣹󷒠󷣒
-󷔥	󷣹󷒠󷊙
-󷔦	󷣹󷒠󷊚
+󷔥	󷅀󷣹󷒠󷊙
+󷔦	󷅀󷣹󷒠󷊚
 󷔧	󷣹󷒠󷅠
 󷔨	󷣹󷒠󷣒󷎰
 󷔩	󷅁󷚀󷣹󷒠
@@ -1035,10 +1040,11 @@ use_preset_vocabulary: false
 󷔵	󷇡󷣹󷒠
 󷔶	󷅀󷣹󷒠
 󷔷	󷅁󷣹󷒠
+󷔸	󷣹󷒠󷊚
 
 󷕀	󷒠󷀩
-󷕁	󷒠󷀩󷘰󷅁
-󷕂	󷒠󷀩󷘰
+󷕁	󷙁󷒠󷀩
+󷕂	󷙀󷒠󷀩
 󷕃	󷒠󷀩󷈀
 󷕄	󷒠󷀩󷌀
 
@@ -1175,6 +1181,7 @@ use_preset_vocabulary: false
 󷘖	󷑠󷖠󷣹󷒠
 󷘗	󷚀󷖠󷣹󷒠
 󷘘	󷒠󷖠󷣹󷒠
+󷘙	󷖠󷣹󷒠󷖠󷣹󷒠󷖠󷣹󷒠󷌀
 
 󷘠	󷣑󷀩
 󷘡	󷣑󷀩󷀩
@@ -1299,7 +1306,7 @@ use_preset_vocabulary: false
 
 󷜐	󷚀󷣹󷣹
 󷜑	󷀩󷀩󷚀
-󷜒	󷒠󷀩󷘰󷀩󷀩󷚀
+󷜒	󷙀󷒠󷀩󷀩󷀩󷚀
 
 󷜠	󷚀󷀩
 󷜡	󷚀󷀩󷆠󷆡
@@ -1580,7 +1587,7 @@ use_preset_vocabulary: false
 󷢺	󷢰󷎰
 󷢻	󷟰󷢰
 󷢼	󷈀󷢰
-󷢽	。󷎰󷢰
+󷢽	󷎰󷢰
 
 󷣐	󷆠󷖠󷣹󷒠
 󷣓	󷣹󷣹
